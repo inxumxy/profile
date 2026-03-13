@@ -40,8 +40,5 @@ Men doimiy ravishda o'rganishda va yangi texnologiyalarni kashf qilishda davom e
 
 ### 🤝 Men bilan bog'laning:
 
-<p align="left">
-<a href="https://t.me/inxumxy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/telegram.svg" alt="inxumxy" height="30" width="40" /></a>
----
 
 ✨ *Kod yozish - bu san'at, har bir qatorda ijod bor!* 
