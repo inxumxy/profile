@@ -7,10 +7,10 @@
 ### 🚀 Men haqimda
 Men doimiy ravishda o'rganishda va yangi texnologiyalarni kashf qilishda davom etayotgan dasturchiman. Kod yozish orqali muammolarga yechim topishni yaxshi ko'raman.
 
-- 🔭 Hozirda **[Loyiha nomi yoki yo'nalish]** ustida ishlayapman.
-- 🌱 Men **[Hozir o'rganayotgan texnologiyangiz, masalan: Go, React yoki AI]** ni o'rganyapman.
+- 🔭 Hozirda **Ai Ml** ustida ishlayapman.
+- 🌱 Men **Ai** ni o'rganyapman.
 - 💬 Men bilan **Dasturlash, Algoritmlar yoki Texnologiyalar** haqida suhbatlashishingiz mumkin.
-- 📫 Men bilan bog'lanish: **[Sizning Telegram yoki Emailingiz]**
+- 📫 Men bilan bog'lanish: **inxumxy@gmail.com**
 
 ---
 
@@ -41,11 +41,7 @@ Men doimiy ravishda o'rganishda va yangi texnologiyalarni kashf qilishda davom e
 ### 🤝 Men bilan bog'laning:
 
 <p align="left">
-<a href="https://t.me/SizningUsername" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/telegram.svg" alt="inxumxy" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/SizningUsername" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="inxumxy" height="30" width="40" /></a>
-<a href="https://instagram.com/SizningUsername" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="inxumxy" height="30" width="40" /></a>
-</p>
-
+<a href="https://t.me/inxumxy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/telegram.svg" alt="inxumxy" height="30" width="40" /></a>
 ---
 
 ✨ *Kod yozish - bu san'at, har bir qatorda ijod bor!* 
